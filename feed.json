@@ -1,13 +1,47 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-11-28T03:34:08Z",
+  "updatedAt": "2026-11-29T04:15:12Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-11-28T03:34:08Z"
+    "reviewedAt": "2026-11-29T04:15:12Z"
   },
   "items": [
+    {
+      "id": "dwarl-nav2-rl-local-controller",
+      "category": "project",
+      "title": "DWARL：在 MuJoCo 训练差速底盘的 Nav2 局部控制器",
+      "url": "https://github.com/nobleo/dwarl",
+      "source": "Nobleo Technology · GitHub",
+      "summary": "已查阅仓库、使用文档和作者公告，未运行。DWARL 用 PPO 在 MuJoCo 训练差速底盘局部控制策略，提供 TurtleBot3 示例，可在 MuJoCo 或 Gazebo 测试，再导出 ONNX 策略接入 ROS 2 Nav2。仓库为 Apache-2.0，项目仍属实验性质，不附预训练导航策略；作者也提到控制有摆动。公开材料展示了仿真工作流，未核实可比较的真机结果。",
+      "whyRelevant": "可借用它的训练、验证、留出测试流程，对比学习控制器与传统控制器；除了到达率，最好同时测速度指令摆动和最小障碍间距。差速策略不能直接搬到全向底盘。",
+      "publishedAt": "2026-11-27",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://github.com/nobleo/dwarl",
+        "https://discourse.openrobotics.org/t/introducing-dwarl-a-fast-reinforcement-learning-based-local-controller-for-nav2/60319",
+        "https://nobleo.github.io/dwarl/"
+      ],
+      "verifiedAt": "2026-11-29T04:15:12Z"
+    },
+    {
+      "id": "navigent-execution-critic-2611.34249",
+      "category": "paper",
+      "title": "Navigent：先核对机器人实际走了多远，再决定是否继续执行",
+      "url": "https://arxiv.org/abs/2611.34249",
+      "source": "arXiv · Xinyu Zhou 等",
+      "summary": "已查阅正文方法、消融和真机实验，未复现。Navigent 让冻结的多模态模型规划动作，由几何模块对照指令与实测位移，并追踪门口或地标的相对位置；发现走不动或可能错过地标时，暂停后续动作、重新观察或沿已走路线回到历史节点。作者在 R2R-CE、RxR-CE 未见场景验证集分别报告 84.0%、86.0% 成功率。固定提示词的 Open-Nav100 消融中，执行检查和路线复核合起来使成功率从 77% 升到 82%，不能归因于单个模块。真机采用轮式里程计和 RGB-D，在六条指令上合计成功 27/30 次，未给出同条件的真机消融。",
+      "whyRelevant": "把高层推理与执行验收拆开：记录动作未完成、地标已错过和恢复失败，避免把所有错误都归因于语义模型。",
+      "publishedAt": "2026-11-25",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.34249",
+        "https://arxiv.org/html/2611.34249v1",
+        "https://github.com/MarsLab-Navigent/Navigent"
+      ],
+      "verifiedAt": "2026-11-29T04:15:12Z"
+    },
     {
       "id": "lingbot-navi-spatial-memory",
       "title": "LingBot-Navi：为连续导航任务复用三维空间记忆",
