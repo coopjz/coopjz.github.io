@@ -1,13 +1,46 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-11-29T04:15:12Z",
+  "updatedAt": "2026-11-30T03:24:56Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-11-29T04:15:12Z"
+    "reviewedAt": "2026-11-30T03:24:56Z"
   },
   "items": [
+    {
+      "id": "anytime-sequential-nav-verification-2611.34764",
+      "category": "paper",
+      "title": "Anytime-Valid Verification：为下一步占据的栅格按需补扫",
+      "url": "https://arxiv.org/abs/2611.34764",
+      "source": "Korchi & Waga · arXiv",
+      "publishedAt": "2026-11-25",
+      "summary": "已读方法、主要实验和压力测试，未复现。论文用序贯似然比为机器人下一步将新覆盖的栅格累积空闲证据，而不是每步固定扫四次。作者报告，在 18 张留出地图上的 324 个静态栅格仿真中，两种方法均到达且未观察到碰撞；自适应门控平均少扫 45.05%。原比较采用各自在验证集选出的不同路由权重；事后固定同一权重的两组比较仍少扫约 43–44%。保证依赖观测模型、静态障碍和准确位姿；持久观测偏置压力测试中，门控 54 次均未到达。",
+      "whyRelevant": "适合拿来设计按需观测的对照实验：把路径选择与执行前验证分开，同时统计扫描次数、到达率和因证据不足而停住的次数，不把少扫或零观测碰撞直接解释成真机更安全。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.34764",
+        "https://arxiv.org/html/2611.34764v1"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-11-30T03:24:56Z"
+    },
+    {
+      "id": "topo-bench-perceptual-aliasing",
+      "category": "project",
+      "title": "TOPO-Bench：用相似地点检验拓扑重定位何时该拒绝",
+      "url": "https://github.com/jiaming-ai/topo-bench",
+      "source": "NUS CLEAR Lab · GitHub",
+      "publishedAt": "2026-06-01",
+      "summary": "已审阅项目页、评测协议和 v1.2 结果，未运行数据。这是 ICRA 2026 的评测工具，6 月 1 日有作者介绍；当前仓库的 v1.2 在 OpenLORIS 室内数据中提供 30 个真地点与相似地点并存的案例，以及 52 个移除真地点、只留相似地点的案例。作者在全量数据上为各方法选择最佳综合阈值时，序列中位数匹配比贪心匹配多找对 6 个困难重访（12/30 对 6/30），却少拒绝 12 个仅含干扰项的案例（26/52 对 38/52）。代码为 MIT；数据下载需接受条款，轻量版提供位姿、里程计与 BoQ 特征，不含原图。",
+      "whyRelevant": "可在留出场景上比较相同误接纳预算下的重访找回率。默认评测只看最后一帧的地点判断；如果中途接纳会创建捷径边，还应记录错误的早期接纳，并单独验证边的可通行性。",
+      "evidenceUrls": [
+        "https://github.com/jiaming-ai/topo-bench",
+        "https://clear-nus.github.io/topo-bench/",
+        "https://clear-nus.github.io/blog/topo-bench"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-11-30T03:24:56Z"
+    },
     {
       "id": "dwarl-nav2-rl-local-controller",
       "category": "project",
