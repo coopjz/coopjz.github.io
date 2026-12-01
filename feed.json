@@ -1,13 +1,47 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-11-30T03:24:56Z",
+  "updatedAt": "2026-12-01T03:42:32Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-11-30T03:24:56Z"
+    "reviewedAt": "2026-12-01T03:42:32Z"
   },
   "items": [
+    {
+      "id": "localization-sufficient-aerial-navigation-2611.37888",
+      "category": "paper",
+      "title": "定位何时足以导航？用过时航拍地图检验多假设定位",
+      "url": "https://arxiv.org/abs/2611.37888",
+      "source": "Gao et al. · arXiv",
+      "publishedAt": "2026-11-27",
+      "summary": "已读方法、主要结果及消融，未复现。作者用现成的 AnyLoc 和粒子滤波保留多个可能位置，再朝已知目标移动。简单方案在轻度过时的 SwissView、灾前地图配灾后观测的 xBD 上，成功率分别为 91% 和 60%；所测最强学习基线为 76% 和 36%。消融没有显示主动绕行能提高这两个评测的成功率。观测是对齐正射影像的裁块，不是机载画面；实验假设无障碍、固定高度的平面运动，也未分离粒子滤波相对于单帧检索的贡献。",
+      "whyRelevant": "适合用来设计地图过时条件下的定位对照：分开记录检索、后验收敛和导航成功率；尤其应比较有辨识度地标的区域与反复匹配错误的区域，不能把结果推广为不需要主动定位。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.37888",
+        "https://arxiv.org/html/2611.37888v1"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-12-01T03:42:32Z"
+    },
+    {
+      "id": "strataslam-floor-gated-slam",
+      "category": "project",
+      "title": "StrataSLAM：给相似楼层分别建图，避免跨层误闭环",
+      "url": "https://github.com/EasyNavigation/StrataSLAM",
+      "source": "URJC Intelligent Robotics Lab · GitHub",
+      "publishedAt": "2026-11-09",
+      "summary": "回看 11 月 9 日作者公告，并核对当前仓库和测试表，未运行。这个 Apache-2.0 ROS 2 项目为每层维护独立子地图，不接受跨层视觉闭环；楼梯、斜坡或电梯产生的楼层转换约束用于离线对齐。作者的重复楼层合成场景 S03 中，20 次均未把楼层叠在一起；2.9° 缓坡 S17 也未叠层，但只有 15/20 通过，另外 5 次楼层高度误差超过 0.25 米。这个数字来自合成场景，不是真实楼宇通过率。",
+      "whyRelevant": "把外观匹配与楼层转换当成不同约束是个可复用的设计。评估楼层地图时，值得把假闭环、漏掉的真实重访和楼层高度误差分开统计；不混层不等于高度正确。",
+      "evidenceUrls": [
+        "https://github.com/EasyNavigation/StrataSLAM",
+        "https://github.com/EasyNavigation/StrataSLAM/blob/main/docs/results.md",
+        "https://github.com/EasyNavigation/StrataSLAM/blob/main/CHANGELOG.md",
+        "https://discourse.openrobotics.org/t/strataslam-open-source-multi-floor-slam-for-ros-2-stairs-elevators-ramps-identical-floors/59649"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-12-01T03:42:32Z"
+    },
     {
       "id": "anytime-sequential-nav-verification-2611.34764",
       "category": "paper",
