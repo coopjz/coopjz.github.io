@@ -1,13 +1,46 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-01T03:42:32Z",
+  "updatedAt": "2026-12-02T04:12:49Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-01T03:42:32Z"
+    "reviewedAt": "2026-12-02T04:12:49Z"
   },
   "items": [
+    {
+      "id": "navcwm-2611.41729",
+      "category": "paper",
+      "title": "NavCWM：先用可执行的 3D 场景规划，再生成导航视频",
+      "url": "https://arxiv.org/abs/2611.41729",
+      "source": "Chen et al. · arXiv",
+      "publishedAt": "2026-11-30",
+      "summary": "已读方法、结果和消融，未复现。NavCWM 用已有位姿、深度和重建几何生成 Three.js 场景，分开描述可见结构与碰撞边界，再用 A* 规划相机路径。沿路径渲染的无纹理视频为冻结的视频生成器提供几何约束。作者报告，在 Target-Bench 的 125 段测试中，同一 MiniMax-H3 加入该约束后，加权综合分从 0.277 升到 0.503。这个分数评估生成视频中的轨迹，不是真机到达率。在另一个基于真实场景扫描的离线比较中，NavCWM 的到达率更高，但留出点云上的无碰撞比例反而更低。",
+      "whyRelevant": "把目标落点、路径净空和外观预测分开，便于定位失败来自哪里。对于语义导航，更逼真的预测视频不能代替独立的几何校验。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.41729",
+        "https://arxiv.org/html/2611.41729v1",
+        "https://chenhongjin811.github.io/NavCWM/"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-12-02T04:12:49Z"
+    },
+    {
+      "id": "x-square-bright-shenzhen-finals-20261129",
+      "category": "news",
+      "title": "BRIGHT 深圳决赛：同一个真机任务换六种条件再测",
+      "url": "https://x2robot.com/en/news/6b0d37820bbacf475aa65b95",
+      "source": "X Square Robot · 主办方公告",
+      "publishedAt": "2026-11-30",
+      "summary": "已读主办方的赛后公告及赛事说明。自变量机器人称，11 月 29 日结束的深圳站有 30 支入围队伍，队伍自定真机任务，决赛每项任务测试六种配置，变化包括物体位置、人为干扰、干扰物和背景。公告称超过 90% 的队伍选择 WALL-API-1.0 参加决赛评测；这是选用比例，不是任务成功率。任务由各队自定、计分也考虑任务难度，不宜把赛事结果当成模型间的统一对照。",
+      "whyRelevant": "适合借鉴的是评测设计：把固定布置下的演示改成同一任务的多条件测试，并单独记录每种变化造成的失败，而不是用一次成功视频代表稳健性。",
+      "evidenceUrls": [
+        "https://x2robot.com/en/news/6b0d37820bbacf475aa65b95",
+        "https://x2robot.com/en/events/bright2026-2.0"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-12-02T04:12:49Z"
+    },
     {
       "id": "localization-sufficient-aerial-navigation-2611.37888",
       "category": "paper",
