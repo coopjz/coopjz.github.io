@@ -1,13 +1,45 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-02T04:12:49Z",
+  "updatedAt": "2026-12-03T04:15:54Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-02T04:12:49Z"
+    "reviewedAt": "2026-12-03T04:15:54Z"
   },
   "items": [
+    {
+      "id": "harnessnav-0-2612.01281",
+      "category": "paper",
+      "title": "HarnessNav-0：用语义拓扑图协调导航、开门与重规划",
+      "url": "https://arxiv.org/abs/2612.01281",
+      "source": "Wang et al. · arXiv",
+      "publishedAt": "2026-12-01",
+      "summary": "已读方法、对照与真机小节，未复现。系统把任务拆解、可组合技能和 ROS 2 执行分层，用语义拓扑图记录门、容器等状态；动作结果改变可达性时，从更新后的图重新规划。作者报告 MultiNav-Bench 上纯导航成功率 34.1%，交互任务 22.73%。交互对照只能导航，不能执行相同的物理交互，因此这组比较无法单独说明规划器更好。Go2 真机展示只有两项任务，涉及开门等物理交互时由人按提示执行。",
+      "whyRelevant": "值得复用的是让技能返回可验证的状态变化，再更新图并重规划。做公平对照时，让不同规划器使用同一组交互技能，分开记录导航抵达、交互成功和完整任务成功。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.01281",
+        "https://arxiv.org/html/2612.01281v1"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-12-03T04:15:54Z"
+    },
+    {
+      "id": "anchorless-uwb-radar-slam-2612.01307",
+      "category": "paper",
+      "title": "无锚 UWB 雷达 SLAM：同一地点的重访不等于同一位姿",
+      "url": "https://arxiv.org/abs/2612.01307",
+      "source": "Vreys et al. · arXiv",
+      "publishedAt": "2026-12-01",
+      "summary": "已读方法、消融和失败分析，未复现。系统融合 UWB 反射的距离和到达角来建占据子图，用最佳对齐与另一独立候选对齐的得分差筛闭环，再将相对位姿加入位姿图。在较长的 454 秒记录上，作者在第 6 档注入轮速噪声后报告：加入度量闭环，轨迹误差 ATE 中位数由 1.562 米降到 0.138 米。另一组使用同一批已接纳的闭环，若改为强制两个重访位姿重合，跨噪声档位的 ATE 中位数反而由 0.090 米升到 0.458 米。评估只有一个室内动捕场地、两条记录；地图细节也不及 LiDAR 对照。",
+      "whyRelevant": "地点识别与度量约束应分开验证：确认是同一区域，不代表两次经过的位姿可以直接并成一个。这里批评的是强制重合的闭环约束，不是否定拓扑导航图。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.01307",
+        "https://arxiv.org/html/2612.01307v1"
+      ],
+      "summaryType": "研究整理",
+      "verifiedAt": "2026-12-03T04:15:54Z"
+    },
     {
       "id": "navcwm-2611.41729",
       "category": "paper",
