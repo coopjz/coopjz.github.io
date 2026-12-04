@@ -1,13 +1,45 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-03T04:15:54Z",
+  "updatedAt": "2026-12-04T03:51:00Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-03T04:15:54Z"
+    "reviewedAt": "2026-12-04T03:51:00Z"
   },
   "items": [
+    {
+      "id": "recurnav-2611.39306",
+      "category": "paper",
+      "title": "RecurNav：把路线进度和失败经验分开记",
+      "url": "https://arxiv.org/abs/2611.39306",
+      "source": "Wang et al. · arXiv",
+      "publishedAt": "2026-11-29",
+      "summary": "已读方法、实验和附录 D–E，未复现。冻结视觉语言模型；单次导航用路线记忆记录当前子目标、观测与运动，跨次尝试把失败整理成可检索的条件经验。作者在 OpenNav-100 的一组 Qwen3.8-27B 对照中，以首轮同样的 58 条成功路线计分、重放同样的 234 次重试，累计成功率为更新经验 85%、无经验对照 76%。首次重试后两组都为 67%；无经验对照独立重跑的首轮是 49%，与原首轮不同。另一个共享起点对照中，持续更新与固定经验库是 85% 对 81%。这些是累计重试结果，不是单次成功率，也不代表换一批路线仍有同样收益。",
+      "whyRelevant": "做导航 agent 的失败复盘时，先固定重试预算与计分起点，再比较无经验、固定经验和更新经验；单次成功率与累计恢复率应分别报告。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.39306",
+        "https://arxiv.org/html/2611.39306v1"
+      ],
+      "verifiedAt": "2026-12-04T03:51:00Z",
+      "summaryType": "研究整理"
+    },
+    {
+      "id": "polygraph-2611.21163",
+      "category": "paper",
+      "title": "Polygraph：不建稠密地图，把多次巡检的轨迹对到同一坐标系",
+      "url": "https://arxiv.org/abs/2611.21163",
+      "source": "Lukovic et al. · arXiv",
+      "publishedAt": "2026-11-16",
+      "summary": "回看 11 月 16 日预印本，已读方法和多会话评测，未复现。Polygraph 将视觉里程计关键帧组成局部簇，跨会话检索后做几何校验，再把相对位姿约束加入位姿图；不构建统一 3D 地图。作者报告，HYDRO 的五次 Spot 记录，按设备汇总的平均 ATE 从只用里程计的 0.299 米降到多会话优化的 0.149 米；五次 iOS 记录由 0.408 米降到 0.312 米。两个多设备站点没有外部基线，配置也在各站点的主设备上调过。它验证的是轨迹对齐，不是路线是否可通行。",
+      "whyRelevant": "多次重访产生的视觉匹配可以用来对齐轨迹，但不能直接当成可走的导航捷径。对稀疏地图，适合把跨会话定位约束与实际可通行边分开维护和评估。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.21163",
+        "https://arxiv.org/html/2611.21163v1"
+      ],
+      "verifiedAt": "2026-12-04T03:51:00Z",
+      "summaryType": "研究整理"
+    },
     {
       "id": "harnessnav-0-2612.01281",
       "category": "paper",
