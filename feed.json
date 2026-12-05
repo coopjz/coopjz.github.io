@@ -1,13 +1,46 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-04T03:51:00Z",
+  "updatedAt": "2026-12-05T03:38:48Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-04T03:51:00Z"
+    "reviewedAt": "2026-12-05T03:38:48Z"
   },
   "items": [
+    {
+      "id": "navbrain-vln-2612.05398",
+      "category": "paper",
+      "title": "NavBrain-VLN：导航策略按需请通用视觉模型复核",
+      "url": "https://arxiv.org/abs/2612.05398",
+      "source": "Wang et al. · arXiv",
+      "publishedAt": "2026-12-03",
+      "summary": "已读方法与实验表，未复现。常用导航策略先给出像素目标，学习到的触发器决定是否请冻结的通用视觉语言模型复核；后者可保留原建议，或短暂接管最多三个高层决策。在 R2R-CE 未见场景、全景输入的仿真评测里，作者报告 Astra high 协作把成功率从 79.3% 提到 82.5%，每个任务平均耗时从 65.0 秒升到 83.0 秒。用同一外部模型随机调用的对照为 78.8%，但触发概率是 25%，学习触发实际为 22%，不是完全同调用预算。",
+      "whyRelevant": "做快慢两级导航时，值得单独比较何时调用、何时保留原动作、何时接管；把调用次数、额外耗时与恢复收益同时报告，不只比较最终成功率。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.05398",
+        "https://arxiv.org/html/2612.05398v1"
+      ],
+      "verifiedAt": "2026-12-05T03:38:48Z",
+      "summaryType": "研究整理"
+    },
+    {
+      "id": "proclosure-2609.12614",
+      "category": "paper",
+      "title": "ProClosure：逐步封闭缺口，但开放式空间仍难分房",
+      "url": "https://arxiv.org/abs/2609.12614",
+      "source": "Muthuraj et al. · arXiv",
+      "publishedAt": "2026-09-11",
+      "summary": "回看 9 月 11 日预印本，已读方法、消融与限制，未复现。系统把结构点云投影到平面，逐步长厚边界并锁定先封闭的区域，再按物体占据范围分配房间。作者在带位姿的 RGB-D 量化评测中报告，加入标注门口提示后，十个楼层的房间 mIoU 从 0.768 升至 0.802。对开放式场景 00873 的底层，房间 mIoU 为 0.647，11 个标注区域只有 4 个观测足够密集而计分。真实单目示例是定性展示；公开仓库不等于已复现完整评测。",
+      "whyRelevant": "这项工作适合作为宽开口和覆盖不足的压力测试。做房间分割对照时，应给方法相同输入，把门口标注留作评估或单独列为额外先验，并报告哪些区域没被充分观测。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2609.12614",
+        "https://arxiv.org/html/2609.12614v1",
+        "https://github.com/ClarityLab-Org/ProClosure"
+      ],
+      "verifiedAt": "2026-12-05T03:38:48Z",
+      "summaryType": "研究整理"
+    },
     {
       "id": "recurnav-2611.39306",
       "category": "paper",
