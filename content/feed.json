@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-05T03:38:48Z",
+  "updatedAt": "2026-12-06T03:48:03Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-05T03:38:48Z"
+    "reviewedAt": "2026-12-06T03:48:03Z"
   },
   "items": [
+    {
+      "id": "regeovln-2612.01147",
+      "category": "paper",
+      "title": "ReGeoVLN：预测下一步几何，但不把每一帧都当作可靠标签",
+      "url": "https://arxiv.org/abs/2612.01147",
+      "source": "Zeng et al. · arXiv",
+      "publishedAt": "2026-12-01",
+      "summary": "已读方法和消融，未复现。模型融合 VGGT 的多视角几何特征与 Qwen2.5-VL 的语义特征，并用已执行动作预测下一时刻的几何状态。训练时根据深度重投影的一致性给转移预测损失连续加权。在 Habitat 的 R2R-CE 未见场景中，作者报告，相比同架构的均匀加权，导航成功率从 58.35% 升到 62.00%，按路径长度加权的成功率从 54.88% 升到 56.70%；硬阈值过滤的成功率为 59.74%。这些结果来自仿真；重投影一致性也不是经过标定的安全置信度。",
+      "whyRelevant": "适合借鉴的是把几何能否观测与预测是否正确拆开评估。对遮挡和深度异常，可比较均匀加权、硬过滤和连续权重，而不是把缺失观测当作负证据。",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.01147",
+        "https://arxiv.org/html/2612.01147v1"
+      ],
+      "verifiedAt": "2026-12-06T03:48:03Z",
+      "summaryType": "研究整理"
+    },
     {
       "id": "navbrain-vln-2612.05398",
       "category": "paper",
