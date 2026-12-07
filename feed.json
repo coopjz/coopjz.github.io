@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-06T03:48:03Z",
+  "updatedAt": "2026-12-07T03:35:18Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-06T03:48:03Z"
+    "reviewedAt": "2026-12-07T03:35:18Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.01506",
+      "category": "paper",
+      "title": "Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection",
+      "url": "https://arxiv.org/abs/2612.01506",
+      "source": "arXiv · Xu 等",
+      "summary": "核对原文 §3–4 与表 1–2。全局层从体素地图选 frontier；局部层先保留更接近子目标的候选动作，再按一步预测观测更新后的协方差迹选动作。作者报告，在规划策略匹配的 18 组 MATLAB 对比中，RIEKF 有 17 组位置 RMSE 更低、17 组归一化位姿 NEES 更接近 1。实机 RIEKF-tr 完成 3/3，RIEKF-glb 2/3，EKF-tr 1/3；每法仅 3 次，使用 AprilTag，且无精确机器人位姿真值，不能据此判断真实位姿一致性。逐步评估也增加运动和计算开销。作者公开 MATLAB 源码，未独立运行代码或复现实验。",
+      "whyRelevant": "提供一个把估计器和动作选择拆开比较的主动 SLAM 设计：可以固定 frontier 或子目标，再测不确定性排序是否值得额外动作与计算。协方差一致性不能替代保护级或越界风险验证，也不是稀疏拓扑法的结果。",
+      "publishedAt": "2026-12-01",
+      "verifiedAt": "2026-12-07T03:35:18Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.01506",
+        "https://arxiv.org/html/2612.01506v1",
+        "https://github.com/MengyaXu/RIEKF-based-3D-active-SLAM"
+      ]
+    },
     {
       "id": "regeovln-2612.01147",
       "category": "paper",
