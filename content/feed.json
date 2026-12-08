@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-07T03:35:18Z",
+  "updatedAt": "2026-12-08T03:38:09Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-07T03:35:18Z"
+    "reviewedAt": "2026-12-08T03:38:09Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.04982",
+      "category": "paper",
+      "title": "Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation",
+      "url": "https://arxiv.org/abs/2612.04982",
+      "source": "arXiv · Son 与 Lee",
+      "summary": "核对原文 §III–IV 与表 I–III。DifiNav 把连续四帧深度融合成机器人局部 BEV，在条件输入中加入距离场，并在扩散轨迹训练时惩罚过小的障碍物间距；在线仍由基于当前深度的 3D ESDF critic 选轨迹。作者在 Isaac Sim 的 2,000 个回合上比较：Hard 成功率 89.0%，第二名 84.4%；在 Hard 消融中，四帧条件 83.2%，加入距离场 BEV 后 86.8%，再加间距损失后 89.0%。报告的 120 ms 延迟对应 RTX 6000 Ada，未见实机对照，不代表车端延迟或碰撞安全保证；未独立复现。",
+      "whyRelevant": "把“生成更好的候选轨迹”和“用几何筛掉差轨迹”分开；对于已有全局拓扑图的系统，可把短时局部空间表示仅用于执行层，不必将实验结果解释为全局建图优势。",
+      "publishedAt": "2026-12-03",
+      "verifiedAt": "2026-12-08T03:38:09Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.04982",
+        "https://arxiv.org/html/2612.04982v1"
+      ]
+    },
     {
       "id": "arxiv-2612.01506",
       "category": "paper",
