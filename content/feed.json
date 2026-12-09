@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-08T03:38:09Z",
+  "updatedAt": "2026-12-09T03:21:34Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-08T03:38:09Z"
+    "reviewedAt": "2026-12-09T03:21:34Z"
   },
   "items": [
+    {
+      "id": "arxiv-2611.05084",
+      "category": "paper",
+      "title": "Sparse Anchors for Visual Multi-Session Registration in Changing Environments",
+      "url": "https://arxiv.org/abs/2611.05084v1",
+      "source": "arXiv · University of Bonn / ETH Zurich",
+      "summary": "阅读方法与实验（§III–IV）。面对相似走廊和施工变化，先用视觉地点检索，再将最佳候选与空间上远离它的最佳候选比较，避免把同一地点的邻近帧当成歧义。经广义 PnP 核验后，保留与同一跨会话变换一致的稀疏锚点，并通过位姿图把约束传播到整段轨迹。作者在 HILTI26 的 15 组跨会话配准中报告：相对 PnP＋位姿图，加入序列共识后，0.5 米阈值内的配准召回率从 45.2% 升至 60.7%；再加入高斯特征场精修为 62.5%（表 II）。这些实验依赖参考与查询各自离线 SfM，排除了部分 SfM 未能建出一致地图的记录；公开仓库还给出完整精修所需的 CUDA/COLMAP 与参考高斯图训练流程。未独立复现。",
+      "whyRelevant": "跨会话回环可把“同一地点的多个高分候选”与“另一个很像的地点”区分开，再用多帧几何一致性确认。地点配准并不验证两点之间可通行，不应把这里的召回率当作拓扑捷径的成功率。",
+      "publishedAt": "2026-11-03",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2611.05084v1",
+        "https://arxiv.org/html/2611.05084v1",
+        "https://github.com/PRBonn/sparse-anchors"
+      ],
+      "verifiedAt": "2026-12-09T03:21:34Z"
+    },
     {
       "id": "arxiv-2612.04982",
       "category": "paper",
