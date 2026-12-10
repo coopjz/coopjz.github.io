@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-09T03:21:34Z",
+  "updatedAt": "2026-12-10T04:07:22Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-09T03:21:34Z"
+    "reviewedAt": "2026-12-10T04:07:22Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.13613",
+      "category": "paper",
+      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
+      "url": "https://arxiv.org/abs/2612.13613v1",
+      "source": "arXiv · cs.RO",
+      "summary": "阅读方法与实验（§II–V）。用真实计算板运行 SmolVLA，以 HTTP/JSON 将观测和动作序列接入 Isaac Sim 的模拟机械臂闭环。连续模式下，仿真在等推理时照常推进，超时动作槽会被丢弃。作者报告，同一微调模型在 RTX 5090 和 Jetson Orin NX 上每平台、每任务各评估 100 回合：抓取平均推理从 177 ms 增至 858 ms，成功率从 67% 降至 47%；推动从 173 ms 增至 845 ms，成功率从 45% 降至 10%（表 I）。推理计时不含通信；只有推理硬件是真实的，机械臂与接触均在仿真中。硬件对照并未单独隔离延迟的因果效应，未独立复现。",
+      "whyRelevant": "同一个模型换到边缘设备，抓取和推动的成功率损失不同。部署评估应同时记录动作执行时的观测年龄、队列断档和任务结果，而不是只报平均推理时间。",
+      "publishedAt": "2026-12-08",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.13613v1",
+        "https://arxiv.org/html/2612.13613v1"
+      ],
+      "verifiedAt": "2026-12-10T04:07:22Z"
+    },
     {
       "id": "arxiv-2611.05084",
       "category": "paper",
