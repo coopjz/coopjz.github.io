@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-10T04:07:22Z",
+  "updatedAt": "2026-12-11T03:23:31Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-10T04:07:22Z"
+    "reviewedAt": "2026-12-11T03:23:31Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.11598",
+      "category": "paper",
+      "title": "EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos",
+      "url": "https://arxiv.org/abs/2612.11598v1",
+      "source": "arXiv · Berasi 等",
+      "summary": "核对原文 §3、§5.1 与附录 C.4。作者从 Ego4D 的不确定性标注中寻找自然缺失的视觉证据，人工核验了 239 个可答和 251 个不可答的视频问题。对比另一组带错误前提的问题时，11 个受测模型在错误前提组的平均拒答率比在证据缺失组高 20.3 个百分点（95% bootstrap 区间 14.8–25.5）。两组问题和视频并非一一配对，来源和问题类型也有差异；不能把差距解释为同一场景的因果效应。作者公开代码和派生标注，原始视频需另行获取；这不是单图延迟或机器人实地评测，未独立复现。",
+      "whyRelevant": "具身问答或语义地图更新时，没拍到和确认不存在是两回事。可用同一相机视角的三组对照检验：目标可见、区域清楚但目标不在、区域被遮挡。只有第二种应该记为明确的负证据。",
+      "publishedAt": "2026-12-07",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.11598v1",
+        "https://arxiv.org/html/2612.11598v1",
+        "https://github.com/BerasiDavide/EgoIDK"
+      ],
+      "verifiedAt": "2026-12-11T03:23:31Z"
+    },
     {
       "id": "arxiv-2612.13613",
       "category": "paper",
