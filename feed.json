@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-11T03:23:31Z",
+  "updatedAt": "2026-12-12T03:56:24Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-11T03:23:31Z"
+    "reviewedAt": "2026-12-12T03:56:24Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.08049",
+      "category": "paper",
+      "title": "Specification Choices for Egocentric SLAM Capture Devices: A Replay Study",
+      "url": "https://arxiv.org/abs/2612.08049v1",
+      "source": "arXiv · Khatana 等",
+      "summary": "核对原文 §III、§V-A 与表 IV、VII。作者固定头戴设备录制的场景和运动，每次只改变一种估计器输入。Monado Reverb G2 的相机–IMU 时序人为偏移 +5 ms 后，OKVIS2、OpenVINS 和 Basalt 各有 7/7 段误差变大或失去跟踪；按作者的失效判据，三者分别有 2、5、3 段未纳入误差统计。另一组留出测试把 G2 记录的时序修正 −2 ms，OKVIS2 与 Basalt 的中位相对平移误差比的几何平均为原来的 0.58 倍，OpenVINS 为 0.76 倍；同样修正在 Aria 上没有改善。结果来自受控录制回放，不是机器人实测，也不是通用的时序标定值；未独立复现。",
+      "whyRelevant": "换 VIO 算法之前，先在同一段干净回放上核对相机曝光和 IMU 的实际采样时序。比较时把跟踪失效单列，别让只统计成功段的误差掩盖掉线。",
+      "publishedAt": "2026-10-26",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.08049v1",
+        "https://arxiv.org/html/2612.08049v1",
+        "https://huggingface.co/datasets/collabora/monado-slam-datasets"
+      ],
+      "verifiedAt": "2026-12-12T03:56:24Z"
+    },
     {
       "id": "arxiv-2612.11598",
       "category": "paper",
