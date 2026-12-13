@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-12T03:56:24Z",
+  "updatedAt": "2026-12-13T04:07:23Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-12T03:56:24Z"
+    "reviewedAt": "2026-12-13T04:07:23Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.12086",
+      "category": "paper",
+      "title": "HSGC-Explore: Incremental Hierarchical Scene Graph Completion for Embodied Exploration",
+      "url": "https://arxiv.org/abs/2612.12086v1",
+      "source": "arXiv · Menon 等",
+      "summary": "核对原文 §IV–VII 与表 I、II。作者按帧编码视野内的房间和物体，不跨帧匹配实例，用增量记忆预测未见房间的位置和家具，再以这些预测为候选观测点打分；实际移动仍依赖二维占据栅格。在 100 套未见过的仿真公寓中，每次限 150 个动作，家具发现曲线的归一化 AUC 从仅用已观测信息的 71.55% 提至 73.59%；去掉房间数先验仍为 73.53%，只用预测家具则为 71.55%。8.36 ms 是 RTX 3080 Ti 上模型增量推理的单步中位数，不含端到端感知和规划。输入仍依赖仿真器提供的视野图，未见家具 3D IoU 不超过 0.013，论文未报告实物机器人验证；结果为作者报告，未独立复现。",
+      "whyRelevant": "可以把预测房间当作探索优先级的线索，而不是地图事实。固定可行候选点，分别比较不加先验、只加房间数和加入房间位置预测，才能判断哪种信息真的让机器人更早找到目标；家具覆盖 AUC 本身不等于任务成功率。",
+      "publishedAt": "2026-12-07",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.12086v1",
+        "https://arxiv.org/html/2612.12086v1"
+      ],
+      "verifiedAt": "2026-12-13T04:07:23Z"
+    },
     {
       "id": "arxiv-2612.08049",
       "category": "paper",
