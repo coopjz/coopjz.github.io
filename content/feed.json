@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-13T04:07:23Z",
+  "updatedAt": "2026-12-14T03:23:51Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-13T04:07:23Z"
+    "reviewedAt": "2026-12-14T03:23:51Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.13083",
+      "category": "paper",
+      "title": "EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators",
+      "url": "https://arxiv.org/abs/2612.13083v1",
+      "source": "arXiv · Ren 等",
+      "summary": "核对原文 §IV–VI、表 I–II 和图 13。方法把遮挡处的候选视角与能到达并摆出该视角的底盘位置配对，再沿行驶路线安排互补的腕相机观测。仿真办公室里，相对同用底盘 LiDAR 与腕部 RGB-D 的 WG-NBVP+L，作者报告遮挡区域平均覆盖率从 70.80% 升至 99.68%，整体覆盖到 90% 的平均时间从 127.08 秒降至 59.05 秒（每方法五次）。仓库消融中，加入多视角窗口后，最终遮挡覆盖仅从 84.96% 升至 85.20%，平均探索时间缩短，但机械臂累计关节运动增加。图 13 展示实体机器人的室内部署，不是实机基线对照。方法仍使用 OctoMap，指标是几何覆盖而非语义找物成功率；未独立复现。",
+      "whyRelevant": "到达巡检点不等于看清货架内侧。把每个候选视角与可达的底盘位置绑定，并分开记录新增可见区域、底盘行程和关节运动，才能判断多看一眼是否划算。",
+      "publishedAt": "2026-12-08",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.13083v1",
+        "https://arxiv.org/html/2612.13083v1"
+      ],
+      "verifiedAt": "2026-12-14T03:23:51Z"
+    },
     {
       "id": "arxiv-2612.12086",
       "category": "paper",
