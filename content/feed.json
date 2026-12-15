@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-14T03:23:51Z",
+  "updatedAt": "2026-12-15T03:49:38Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-14T03:23:51Z"
+    "reviewedAt": "2026-12-15T03:49:38Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.03325",
+      "category": "paper",
+      "title": "Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.03325v1",
+      "source": "arXiv · Chen 等",
+      "summary": "核对原文 §3、§4.3–4.5、表 6 和附录 L。作者从冻结的视觉语言模型隐藏状态直接读出指向点、功能区域热图和轨迹航点，与视觉特征一起交给不接收文本的流匹配动作模型。在表 6 的接口测试中，指向和热图读出分别耗时 0.448 和 0.434 秒/样本，对比自回归坐标解码的 2.993 秒；这是接口速度，不是整机闭环加速。作者在同一套双相机 PiPER 抓放流程、相同示范数据下报告成功 121/150 次，对照策略 π₀.₅ 为 79/150 次。实机仅测一类抓放任务、三种视觉干扰条件，不能据此推断开放场景泛化；未独立复现。",
+      "whyRelevant": "显式空间输出可以单独检查：是目标点找错了、接触区选偏了，还是执行时掉落？比只看任务成败更容易定位问题。比较接口速度时，仍应另外测相机到控制的总延迟。",
+      "publishedAt": "2026-12-02",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.03325v1",
+        "https://arxiv.org/html/2612.03325v1"
+      ],
+      "verifiedAt": "2026-12-15T03:49:38Z"
+    },
     {
       "id": "arxiv-2612.13083",
       "category": "paper",
