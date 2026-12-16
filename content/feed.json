@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-15T03:49:38Z",
+  "updatedAt": "2026-12-16T03:42:28Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-15T03:49:38Z"
+    "reviewedAt": "2026-12-16T03:42:28Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.18693",
+      "category": "paper",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "url": "https://arxiv.org/abs/2612.18693v1",
+      "source": "arXiv · Yoo 等",
+      "summary": "核对原文方法、表 1–2 和附录 F.7–F.8。系统随视频更新三维物体实例、位置历史和相机轨迹；提问时检索相关视频片段，并按需把空间记忆交给同一个冻结的多模态模型。作者保留 300 道 OVO-S-Bench 题的专用地图，撤去其余被选中的地图后，两套基准的总体准确率基本不变，测时样本的平均响应分别从 1.25 降至 1.04 秒、0.98 降至 0.83 秒。这组测时假设记忆已就绪；并行更新记忆的另一次测试用了两张 H200，190 次无重叠查询的均值为 1.73 秒。实验是给定视频的空间问答，不验证机器人主动探索，也不能外推到云端延迟；未独立复现。",
+      "whyRelevant": "比较空间记忆读出时，可固定轨迹、证据帧和回答模型，只换物体历史或渲染地图，分清答案改善来自看到了新证据，还是把同一份证据读得更好。",
+      "publishedAt": "2026-12-11",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.18693v1",
+        "https://arxiv.org/html/2612.18693v1",
+        "https://youngbeomyoo.github.io/LiveSpace/"
+      ],
+      "verifiedAt": "2026-12-16T03:42:28Z"
+    },
     {
       "id": "arxiv-2612.03325",
       "category": "paper",
