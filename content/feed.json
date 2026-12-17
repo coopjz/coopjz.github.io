@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-16T03:42:28Z",
+  "updatedAt": "2026-12-17T04:12:57Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-16T03:42:28Z"
+    "reviewedAt": "2026-12-17T04:12:57Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.22486",
+      "category": "paper",
+      "title": "PIVOT: Local Adaptation with Global Intent for Human-Aware Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.22486v1",
+      "source": "arXiv · Wei 等",
+      "summary": "核对原文 §3–4 和表 2–3。PIVOT 保留当前导航子目标，比较到同一目标的局部路径；绕行结束后，用实际到达位姿和观测更新拓扑图，再决定下一步。作者在 Habitat 的 HA-VLNCE 未见场景中做累积消融：加入局部干预后，发生碰撞的回合占比由 61.96% 降至 33.77%；再加入重接后降至 32.58%，无碰撞任务完成率从 25.94% 升至 26.32%。主要降幅来自局部干预。A100 上额外 166.9 毫秒是每次高层决策的开销，不是端到端尾延迟。结果来自模拟，不是实机或人机安全验证；未独立复现。",
+      "whyRelevant": "局部绕行不必改掉全局意图。值得单独测的是：绕开行人后，系统能否用实际到达位置确认接回原计划，而不是把原先预计的到达当成已经发生。",
+      "publishedAt": "2026-12-14",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.22486v1",
+        "https://arxiv.org/html/2612.22486v1"
+      ],
+      "verifiedAt": "2026-12-17T04:12:57Z"
+    },
     {
       "id": "arxiv-2612.18693",
       "category": "paper",
