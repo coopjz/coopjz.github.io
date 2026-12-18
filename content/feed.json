@@ -1,13 +1,31 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-17T04:12:57Z",
+  "updatedAt": "2026-12-18T03:35:28Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-17T04:12:57Z"
+    "reviewedAt": "2026-12-18T03:35:28Z"
   },
   "items": [
+    {
+      "id": "internlm-sage-decision-1-5",
+      "category": "project",
+      "title": "Sage-Decision-1.5: Structured Multimodal Decision Models",
+      "url": "https://huggingface.co/collections/internlm/sage-decision-15",
+      "source": "InternLM · Hugging Face / GitHub",
+      "summary": "核对官方仓库、权重集合和 2B 模型卡。该系列提供 0.8B、2B、4B、9B、27B 权重。输入共享状态、可选图像以及预定义问题和选项；模型把候选映射到单 token 符号，在一次前向中对各字段评分，再映射回原选项，不逐字生成答案。作者在 Public Vision Decision Index 0.3 报告 v1.5 2B 为 68.62，前代同标称规模为 53.40。它衡量给定选项内的偏好，不证明当前视觉证据充分，也不是闭环导航、具身问答或延迟验证；未独立运行。日期据官方 2B 权重仓库创建记录。",
+      "whyRelevant": "可把回答、回访已有位置和继续探索交给一个固定候选接口。先用同一段记录替换当前可见与遮挡旧证据，并打乱选项顺序，检查决策是否跟着证据而不是选项位置走。",
+      "publishedAt": "2026-12-15",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://huggingface.co/collections/internlm/sage-decision-15",
+        "https://github.com/InternLM/Intern-Decision",
+        "https://huggingface.co/internlm/Sage-Decision-1.5-2B/blob/e1001e75fb37c9c25afcc7e8430fa0705836eae1/README.md",
+        "https://huggingface.co/api/models/internlm/Sage-Decision-1.5-2B"
+      ],
+      "verifiedAt": "2026-12-18T03:35:28Z"
+    },
     {
       "id": "arxiv-2612.22486",
       "category": "paper",
