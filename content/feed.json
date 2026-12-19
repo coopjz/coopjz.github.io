@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-18T03:35:28Z",
+  "updatedAt": "2026-12-19T03:54:31Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-18T03:35:28Z"
+    "reviewedAt": "2026-12-19T03:54:31Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.20706",
+      "category": "paper",
+      "title": "PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry",
+      "url": "https://arxiv.org/abs/2612.20706v1",
+      "source": "arXiv · Xu 等",
+      "summary": "核对原文方法、实验协议与表 IV、X。PhysVIO 在循环网络中显式保留速度、重力和陀螺仪／加速度计偏置，共 12 维；每步用解析惯性传播推进状态，并把更新后的状态反馈给下一步惯性推断。作者在 KITTI 留出测试序列 0034 上报告：相同参数预算下，相比带辅助监督的隐状态方案，整段 ATE 从 63.27 m 降至 31.02 m，但相邻帧平移 RPE 从 0.0663 m 升至 0.0745 m。30 W Jetson AGX Orin 上为 59.52 次更新/秒，是 CUDA Graph 下的稳态 FP32 推理，不是传感器到位姿的端到端延迟。这是 VIO 精度实验，不是故障下的误差界或完整性验证；未独立复现。",
+      "whyRelevant": "逐帧误差更小，不代表整段漂移更少。比较学习型 VIO 与滤波器时，值得同时报告短程 RPE、长程 ATE 和跟踪失效，而不是用单一指标判断。",
+      "publishedAt": "2026-12-13",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.20706v1",
+        "https://arxiv.org/html/2612.20706v1"
+      ],
+      "verifiedAt": "2026-12-19T03:54:31Z"
+    },
     {
       "id": "internlm-sage-decision-1-5",
       "category": "project",
