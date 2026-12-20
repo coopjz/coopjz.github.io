@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-19T03:54:31Z",
+  "updatedAt": "2026-12-20T04:16:30Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-19T03:54:31Z"
+    "reviewedAt": "2026-12-20T04:16:30Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.29375",
+      "category": "paper",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "url": "https://arxiv.org/abs/2612.29375v1",
+      "source": "arXiv · Aljalbout 等",
+      "summary": "核对原文 §4–6，重点是图 3 的受控消融。作者把世界动作模型拆成视频预训练、训练时的视频预测损失，以及动作头是否读取预测的未来。标准 LIBERO 中，同时去掉视频损失和未来条件后，成功率只从 98.3% 降到 95.4%；但用 DROID 训练、在 RoboLab-120 做零样本仿真评测时，同样的删减使成功率从 38.4% 降到 2.6%。只禁用未来条件、保留视频损失时，仍保有完整模型约 36% 的 RoboLab 成功率。38.4% 到 2.6% 不是视频损失的单项效应；这组数字来自作者的操作仿真消融，不是实机结果，也未独立复现。",
+      "whyRelevant": "比较 VLA 与世界动作模型时，别只测快饱和的同域任务。可以分别消融训练时的未来预测和推理时对未来的读取，再用有扰动、跨场景的闭环任务看差异。",
+      "publishedAt": "2026-12-17",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.29375v1",
+        "https://arxiv.org/html/2612.29375v1"
+      ],
+      "verifiedAt": "2026-12-20T04:16:30Z"
+    },
     {
       "id": "arxiv-2612.20706",
       "category": "paper",
