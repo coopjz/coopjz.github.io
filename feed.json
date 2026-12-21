@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-20T04:16:30Z",
+  "updatedAt": "2026-12-21T04:14:08Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-20T04:16:30Z"
+    "reviewedAt": "2026-12-21T04:14:08Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.28129",
+      "category": "paper",
+      "title": "LoopNav: Stop Going Back and Forth — Closed-Loop Global Spatial Memory for Lifelong Object Navigation",
+      "url": "https://arxiv.org/abs/2612.28129v1",
+      "source": "arXiv · Hu 等",
+      "summary": "核对原文 §4.3–4.4。LoopNav 把可信物体、观测快照和探索前沿放进同一张全局俯视图，并用近期决策中重复的目标选择来重新排序候选。作者在固定感知、VLM 和规划器的仿真消融中发现：只把历史加进提示词，决策振荡率反而从 53.77% 升到 59.88%；再加显式重排降到 11.09%，成功率为 81.29%。完整系统依赖几何图，不是纯稀疏拓扑方法。实机 63/75 是每次试验重置记忆的结果；另一个连续实验不重置记忆，20 次运行完成 76/100 个子任务。结果为作者报告，未独立复现。",
+      "whyRelevant": "给模型看历史和真正防止来回改主意是两回事。可在同一段决策记录里分别统计候选切换、重复选择同一物理位置和实际折返，也别把为获取新证据而回访算成振荡。",
+      "publishedAt": "2026-12-17",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.28129v1",
+        "https://arxiv.org/html/2612.28129v1"
+      ],
+      "verifiedAt": "2026-12-21T04:14:08Z"
+    },
     {
       "id": "arxiv-2612.29375",
       "category": "paper",
