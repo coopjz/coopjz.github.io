@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-21T04:14:08Z",
+  "updatedAt": "2026-12-22T04:11:02Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-21T04:14:08Z"
+    "reviewedAt": "2026-12-22T04:11:02Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.29411",
+      "category": "paper",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "url": "https://arxiv.org/abs/2612.29411v1",
+      "source": "arXiv · Gao 等",
+      "summary": "核对原文 §4–6 与图 4。FOCUS 对比同一时刻的两种动作预测：只用策略原本能看到的输入，或再加入额外相机视角／较早画面。若额外画面显著改变预测的动作分布，说明当前输入可能缺了判断动作所需的线索。作者按轨迹平均分筛选示范，再用原有观测微调 π₀.₅，部署时不加传感器。两项仿真和四项实机操作中，保留 60% 示范相对用全量数据训练，闭环成功率平均提高 20.5 个百分点（跨任务和两种筛选方式取平均）；同样保留比例和训练预算下，随机筛选反而降低平均成功率。若原视角和辅助视角都看不清关键部位，分数可能漏检。结果为作者报告，未独立复现。",
+      "whyRelevant": "成功示范不一定给策略提供了足够的监督：同样的遮挡画面，可能对应相反的插接修正动作。遇到这类分歧，值得先用额外视角或历史帧检查信息缺口，再决定该补观测还是筛数据。",
+      "publishedAt": "2026-12-17T18:56:28Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.29411v1",
+        "https://arxiv.org/html/2612.29411v1#S4",
+        "https://arxiv.org/html/2612.29411v1#S5.SS3"
+      ],
+      "verifiedAt": "2026-12-22T04:11:02Z"
+    },
     {
       "id": "arxiv-2612.28129",
       "category": "paper",
