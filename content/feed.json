@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-22T04:11:02Z",
+  "updatedAt": "2026-12-23T04:10:57Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-22T04:11:02Z"
+    "reviewedAt": "2026-12-23T04:10:57Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.26544",
+      "category": "paper",
+      "title": "MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation",
+      "url": "https://arxiv.org/abs/2612.26544v1",
+      "source": "arXiv · Yap 等",
+      "summary": "核对原文 §III–V、Tables I/III 与消融。MemFrontier 在探索时稀疏保存带位姿的 RGB-D 关键帧与前沿描述，用同一嵌入空间检索；若旧画面可定位目标则直接回访，若无法验证则利用记忆中的前沿继续搜索。GOAT-Bench 上 GPT-4o 版本的成功率/SPL 为 55.2/34.7%，OpenFrontier 为 37.8/17.3%；但单独去掉前沿记忆引导后为 55.6/34.3%，因此不能把全系统提升归因于前沿引导。在半静态 Moved 子集，作者改变初始探索协议时结果为 55.0/34.7%，沿用原协议时只有 45.0/19.1%，后者才与 WDILMG 的 50.0/43.0% 同协议。系统无需稠密三维重建，但 Isaac Sim 仍用二维占据图规划；实机仅展示案例。数据为作者报告，未独立复现。",
+      "whyRelevant": "把曾见到的物体与尚未探索的方向放在同一记忆中，有利于跨任务复用。值得单独评估旧位置是否仍有效：几何抵达、基准任务成功与实时确认目标实例不是同一件事；尤其是探索耗尽后，论文的末级回退允许驶往保存的相机位姿。",
+      "publishedAt": "2026-12-16T13:18:20Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.26544v1",
+        "https://arxiv.org/html/2612.26544v1",
+        "https://github.com/cvg/MemFrontier"
+      ],
+      "verifiedAt": "2026-12-23T04:10:57Z"
+    },
     {
       "id": "arxiv-2612.29411",
       "category": "paper",
