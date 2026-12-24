@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-23T04:10:57Z",
+  "updatedAt": "2026-12-24T04:16:04Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-23T04:10:57Z"
+    "reviewedAt": "2026-12-24T04:16:04Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.37610",
+      "category": "paper",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://arxiv.org/abs/2612.37610v1",
+      "source": "arXiv · Fan 等",
+      "summary": "核对原文 §3–4、表 1–5。SHINE 用带版本的任务管理器区分当前与排队任务，拒绝过期规划结果；按任务开始、被打断和当前三个时间点保存场景状态，四类角色负责指令规范化、子目标规划、阶段核验和恢复。Talk2Switch 在不重置环境的条件下，除了新目标是否达成，还检查是否保留、恢复旧状态并遵守顺序。LIBERO-Goal-Switch 的 1,540 回合中，SHINE 搭配切换数据微调的 π₀.₅，完整指令成功率为 73.57%，直接运行原模型为 9.74%；两者训练不同，不能把全部提升归因于 Harness。表 3 中单 Agent 版本为 62.21%，但知识、记忆、控制和预算也不同，不能归因于 Agent 数量。实机 Franka 文本指令切换每种方法 120 次，完整指令成功率为 60.0% vs 24.2%，训练同样不等量；顺序组合仍较难。作者报告，未独立复现。",
+      "whyRelevant": "用户中途改变目标时，成功不仅是抵达新目标，还可能要求恢复旧动作造成的状态变化。把新任务版本、旧状态的时间来源和独立核验分开记录，比只保留对话历史更便于分析；比较不同 Harness 时应固定执行器、技能和预算，另记任务切换延迟。",
+      "publishedAt": "2026-12-22T18:05:51Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.37610v1",
+        "https://arxiv.org/html/2612.37610v1",
+        "https://geyi-fan.github.io/Talk2Switch/"
+      ],
+      "verifiedAt": "2026-12-24T04:16:04Z"
+    },
     {
       "id": "arxiv-2612.26544",
       "category": "paper",
