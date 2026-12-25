@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-24T04:16:04Z",
+  "updatedAt": "2026-12-25T03:37:28Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-24T04:16:04Z"
+    "reviewedAt": "2026-12-25T03:37:28Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.39390",
+      "category": "paper",
+      "title": "SPM-Nav: Persistent Space–Portal Memory for Zero-Shot Object Navigation",
+      "url": "https://arxiv.org/abs/2612.39390v1",
+      "source": "arXiv · Liu 等",
+      "summary": "核对原文 §3–4、表 2/7 与附录 A–C。SPM-Nav 给区域而非单个视点保存目标相关性、历史观测、负证据和已消耗搜索预算；新区域需经过几何与语义证据稳定，Portal 则在实际穿越后记录两侧可通行锚点。区域搜索结束不代表失去通过该区域的价值。HM3D-v2 的 1,000 个回合中，完整方法 SR/SPL 为 83.8/37.6%，相同感知与导航管线的无 LLM 前沿基线为 70.7/30.2%；同时移除 Portal 表示及其引导控制后为 79.1/35.6%，平均多执行 16.02 步。单独移除持久区域记忆或自适应搜索的 SPL 差值置信区间均包含零。在固定 50 回合的 HM3D-v1 诊断子集，关闭保连通的 Transit 后，下游区域到达率由 73.42% 降至 2.13%，不能等同于全基准的任务成功率。系统仍依赖在线几何地图、前沿与预训练 PointNav；仅仿真，原文称代码将来发布，未独立复现。",
+      "whyRelevant": "把一个房间「不值得继续找」与「不值得经过」分开非常关键：低目标概率区域仍可能是去往目标房间的必经通道。区域级搜索预算和已穿越连接应分别核验，避免关闭局部搜索时误断全局连通性。",
+      "publishedAt": "2026-12-23T15:53:17Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.39390v1",
+        "https://arxiv.org/html/2612.39390v1"
+      ],
+      "verifiedAt": "2026-12-25T03:37:28Z"
+    },
     {
       "id": "arxiv-2612.37610",
       "category": "paper",
