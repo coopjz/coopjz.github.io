@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-25T03:37:28Z",
+  "updatedAt": "2026-12-26T04:17:37Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-25T03:37:28Z"
+    "reviewedAt": "2026-12-26T04:17:37Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.41439",
+      "category": "paper",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "url": "https://arxiv.org/abs/2612.41439v1",
+      "source": "arXiv · Cheon 等",
+      "summary": "核对原文 §3、§5.2、表 5 与附录 B–C/E。Seasoned Place 在办公室和会议室中按脚本重演活动，采集 180 次按时间排序的会话，跟踪 362 个实例，记录 RGB-D、LiDAR、IMU、跨会话实例 ID、物体位姿以及导致物体变化的活动。五项任务区分单次建图、跨会话匹配与变化检测，以及利用历史的建图、预测和事件推断。表 5 的 ST2 在 18 个正常时间的会话对（218 个变化物体）中，LLM 基线加入时间后，变化物体所在支撑面或容器预测准确率由 79.4% 到 89.0%，再加入活动标签仍为 89.0%。在 24 个时间戳被重新分配的测试对（329 个变化物体）中，纯历史、历史加时间、再加已知活动的结果分别是 47.7%、39.5%、79.9%。这些实验使用标注历史而非系统实时构建的历史，活动在 ST2 中已知，且只有两个真实房间、采集为手持传感器、活动按脚本重演；不等于闭环机器人可自动发现活动或定位全部变化。轨迹参考由多传感器融合构建，并非独立动捕。作者报告，未独立复现；实际数据下载未核验。",
+      "whyRelevant": "长期语义地图不应把时间规律当作事实。区分物体实例身份、最后确认的观测、活动条件下的位置预测和当前可见性；用时间失配与事件缺失分别检验记忆是否过时。该数据集尤其适合比较已知历史条件下的位置预测与跨会话关联误差，而非直接把预测置信度当作导航成功。",
+      "publishedAt": "2026-12-24T18:58:21Z",
+      "verifiedAt": "2026-12-26T04:17:37Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.41439v1",
+        "https://arxiv.org/html/2612.41439v1"
+      ]
+    },
     {
       "id": "arxiv-2612.39390",
       "category": "paper",
