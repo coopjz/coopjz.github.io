@@ -1,13 +1,31 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-26T04:17:37Z",
+  "updatedAt": "2026-12-27T04:16:59Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-26T04:17:37Z"
+    "reviewedAt": "2026-12-27T04:16:59Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.40651",
+      "category": "paper",
+      "title": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
+      "url": "https://arxiv.org/abs/2612.40651v1",
+      "source": "arXiv · Dosi 等",
+      "summary": "核对原文 §IV–VIII、表 3/4 与图 7。IntelX 用 U-Net 从机器人坐标系的 20 米局部占据图直接预测候选位置的覆盖增益，不必生成未知空间的几何图像；从增益的多个角向峰值识别路口，以多位姿一致性验证后记录分支，优先清理较弱的分支以减少后期折返，分支内则追随较强增益。KTH 中型办公图 20 次试验中，达到 99% 覆盖的平均路线长 546.3 米，MapEx 为 687.5 米，两者平均覆盖均为 99%。但 HouseExpo 的平均最终覆盖率为 97.2%，低于 MapEx 的 99%；达到阈值的路程仅统计成功回合。图 7 同一起点仅一次试验，弱分支优先 516 米达到 99%，强分支优先 679 米，后者在 250 米处反而覆盖更多（60% vs 43%）。预测型基线使用不同的传感范围；全部方法的 A* 路径执行均使用仿真器完整占据图，并非未知环境闭环无图导航。作者报告预测器 8.1 ms，不是整套控制延迟；仅仿真，启发式阈值需调节，未独立复现。项目页提供代码与浏览器演示（演示压缩权重、更新频率不同）。",
+      "whyRelevant": "探索可以直接预测候选动作带来的收益，而非重建所有未见区域。全局分支选择要区分局部收益高低与未来折返代价：低增益方向可能是短盲端，但也可能被遮挡，不能直接视为终止。评估时固定传感与局部路径执行条件、分开报告完成率及完成后路程；几何覆盖不等同于语义任务完成。",
+      "publishedAt": "2026-12-24T09:18:39Z",
+      "verifiedAt": "2026-12-27T04:16:59Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.40651v1",
+        "https://arxiv.org/html/2612.40651v1",
+        "https://irvlutd.github.io/IntelX/",
+        "https://github.com/IRVLUTD/IntelX"
+      ]
+    },
     {
       "id": "arxiv-2612.41439",
       "category": "paper",
