@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-28T03:37:50Z",
+  "updatedAt": "2026-12-29T04:15:11Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-28T03:37:50Z"
+    "reviewedAt": "2026-12-29T04:15:11Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.41454",
+      "category": "paper",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "source": "arXiv · Wu 等",
+      "summary": "核对原文 §3–5、表 4、6–9、11、14 及附录 F。作者对 Qwen3-VL-8B 与 Wan2.2-TI2V-5B（另带冻结 UMT5-XXL 文本编码器）分别训练同结构、独立随机初始化的 6.38 亿参数流匹配动作专家，匹配示范数据、优化日程、相机与视觉 token 数。W-WAM 仅在训练时加入未来视频监督，推理时无需生成未来帧。在 LIBERO、RoboTwin、RoboCasa 合计 114 项任务中，W-WAM 对默认 Q-VLA 胜 62、平 20、负 32。LIBERO-Plus 1.5 倍训练数据的关键消融：无视频监督 73.04%／83.11ms，训练时视频监督 87.17%／83.25ms，推理也联合生成未来视频 90.31%／399.91ms；Q-VLA 为 75.07%／67.57ms。时延为 RTX 5090 上 JAX 预热后 200 次离线单样本 32 动作块均值，而非传感器到执行器时延。Franka 四项真机任务标准条件分别完成 78/100 与 72/100；干扰条件为 48/120 与 32/120，外部参考 π0.5 达 82/120，但预训练不同。原始训练数据下背景扰动反而是 Q-VLA 更强（79.37% 对 39.41%）。RoboCasa 数据扩展保持轨迹呈现次数而非严格相同更新步数，且包含合成示范。预训练骨干、梯度路径与训练算力未完全等价，不能推断任意 WAM 都优于 VLA。作者报告，未复现；公开仓库提供 JAX 实现及仿真策略发布索引。",
+      "whyRelevant": "视频预测监督与推理时显式预测是两个独立设计维度。此消融提示可以利用训练阶段的未来信息改善当前观测表征，同时保持直接动作推理；评估时应控制动作专家、数据和计算预算，并分开报告背景、语言、干扰条件、成功率和动作块延迟。对比世界模型架构时，比仅看不同规模的排行榜更有诊断价值。",
+      "publishedAt": "2026-12-24T18:59:52Z",
+      "verifiedAt": "2026-12-29T04:15:11Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.41454v1",
+        "https://arxiv.org/html/2612.41454v1",
+        "https://github.com/iPPLab/WAM-vs-VLA"
+      ]
+    },
     {
       "id": "arxiv-2612.41181",
       "category": "paper",
