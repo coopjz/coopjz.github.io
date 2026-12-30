@@ -1,13 +1,29 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-29T04:15:11Z",
+  "updatedAt": "2026-12-30T04:06:24Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-29T04:15:11Z"
+    "reviewedAt": "2026-12-30T04:06:24Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.41628",
+      "category": "paper",
+      "title": "Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory",
+      "url": "https://arxiv.org/abs/2612.41628v1",
+      "source": "arXiv · Abate 等",
+      "summary": "核对原文 §5–8、表 4–5。RSS 2024 Khronos 的期刊扩展，新增位姿链边缘化与长期建图模块：在归档稠密网格中检测同一区域不同时段的观测，配准后重建临时形变图，经鲁棒全局优化验证才合并冗余表面，保留物体变化与观测时段。平移、各向同性信息模型下，消除位姿的 Schur 补可闭式求解；控制点耦合随时间间隔指数衰减的保证还依赖锚定条件。26 个融合事件的中值耗时 3.8ms，平移模型相对精确稠密边缘化的 KL 低于 10⁻¹⁰；部署的 SE(3) 图仅为近似（KL 中值 0.35）。52 分钟室内反复访问实测序列中，背景网格顶点从 217 万降至 32.7 万（减少 84.9%），10cm 几何精度/完整度 100.0%/99.9%，但以未融合地图为参考而非独立真值；室外少重访序列仅减少 12.1%。Office 仿真有实际 VIO 漂移时，60 个候选只有 7 个配准，融合并未稳定纠正漂移。室内长序列最终变化检测 F1 仅 10.1%；错误变化标签会累积且不撤回。论文明确承认仍保存每个位姿的视点记录，因此只有网格和物体的存储受场景规模约束，并非全系统内存与时间无关。融合耗时在离线重放测得、均值 3.7s。作者报告，未复现；Khronos-2 对应代码版本尚未确认。",
+      "whyRelevant": "长期空间记忆不仅要删除重复几何，更要区分观测冗余与真实变化。对于稀疏拓扑或语义地图，可借鉴“先验证再融合”、保留时序与来源证据的设计，同时分别测网格/节点、视点元数据及历史记录增长，避免把局部地图压缩等同于系统内存有界。低变化检测 F1 也提醒：需要对错误的历史变化判断提供可撤销机制。",
+      "publishedAt": "2026-12-25T01:04:35Z",
+      "verifiedAt": "2026-12-30T04:06:24Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.41628v1",
+        "https://arxiv.org/html/2612.41628v1"
+      ]
+    },
     {
       "id": "arxiv-2612.41454",
       "category": "paper",
