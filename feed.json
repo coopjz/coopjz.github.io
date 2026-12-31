@@ -1,13 +1,30 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-30T04:06:24Z",
+  "updatedAt": "2026-12-31T03:53:25Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-30T04:06:24Z"
+    "reviewedAt": "2026-12-31T03:53:25Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.42510",
+      "category": "paper",
+      "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+      "url": "https://arxiv.org/abs/2612.42510v1",
+      "source": "arXiv · Liu 等",
+      "summary": "核对原文 §3–6、附录 C/F 及表 2–4、8–9。以 Qwen3.5-9B 为高层决策器，将语言导航封装为 agent harness：在线图记忆存相对位姿、高度、可选语义标签与已走过的里程计边；模型可更新计划、查看图、标记节点、回溯、选择图像地面像素交给冻结点目标控制器并停止。局部图视图由观测 RGB-D 和位姿渲染，控制器仍依赖深度与相对里程计，不使用外部 NavMesh 寻路。采集 ARGR 轨迹时，专家先自主探索，失败时短暂获得真值路径提示，恢复后删除提示再监督训练；4.3k 回合 RUFT 加在线 GRPO。R2R-CE/RxR-CE 全量 val_unseen 共 5508 回合，作者报告 SR 71.5%/73.3%，SPL 54.1%/48.2%；相同训练权重仅保留动作/停止工具时 SR 62.5%/64.9%。去掉计划追踪使双任务平均 SR 从 72.4% 降至 59.3%，去图记忆降至 67.8%、去标签降至 66.5%。HM3D ObjectNav 冻结迁移 SR/SPL 为 60.8%/29.0%，但 HM3D 已用于训练，不能视为完全未见域。报告的 18 H100 GPU-hours 是后训练而非预训练或专家数据采集总成本；H20 仿真服务 32 回合平均 VLM 每轮 0.80s、每回合端到端 23.3s。KV 前缀复用降低首 token 延迟，但文本历史仍增长。真机四足仅定性演示，无汇总实测成功率；截至核对，仓库仅 README 与素材，代码/权重尚无可核实的发布。作者报告，未复现。",
+      "whyRelevant": "最值得借鉴的是将空间记忆、显式计划进度与回溯恢复作为互补工具共同训练，而非把整张图逐轮塞进上下文。消融显示独立增加地图工具不必然解决循环；应在固定控制器与任务上比较图记忆、标签、进度锚点各自及组合的影响，分开测实际到达、停止、重访和端到端耗时。",
+      "publishedAt": "2026-12-26T03:39:37Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.42510v1",
+        "https://arxiv.org/html/2612.42510v1",
+        "https://github.com/Evoverse-Lab/Narua-0"
+      ],
+      "verifiedAt": "2026-12-31T03:53:25Z"
+    },
     {
       "id": "arxiv-2612.41628",
       "category": "paper",
