@@ -1,13 +1,32 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2026-12-31T03:53:25Z",
+  "updatedAt": "2027-01-01T04:16:27Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2026-12-31T03:53:25Z"
+    "reviewedAt": "2027-01-01T04:16:27Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.45578",
+      "category": "paper",
+      "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "url": "https://arxiv.org/abs/2612.45578v1",
+      "source": "arXiv · Zhou 等",
+      "summary": "核对原文 §III–V、表 III–IV 及公开评测仓库。将地图简化与世界真实变化拆为两条正交实验轴：M1–M5 在同一场景依次去掉俯视图、尺度、支路并合并非地标路口（仍保持地图有效）；W1–W5 固定地图、改变建筑施工阶段。两种 VLM 通过同一 MCP 接口获取四向 RGB、地图图像/文本图，并执行移动、转向、宣告抵达，默认不知道位姿或路线。六个留出区域的 31 条路线、22 个目标上，无地图 SR 47%，M1–M5 分别 90/83/81/60/52%；每步告知真值位姿后 M5 达 98%。M4/M5 匹配消融中无位姿/起始位姿/一次查询/每步真值位姿 SR 56/74/77/95%，表明仅初始定位不足；每步位姿加只标目标的地图也可达 98%。在另一开发建筑的封路实验中，即使给真值位姿仍有绕行代价：省略实际开放捷径，SPL 86%→68%；绘制已封闭走廊，SPL 48%→36%（分析脚本按各自世界最短路计分）。约 0.59 的封闭概率盈亏点仅适用于该实验设置，非通用阈值。数据集含 75 张地图、68 个世界及九种机器人形式的可通行性参考，但 1120 回合导航评测是仿真的参考运动载体，并非九种真机实测；独立定位和真实动态场景仍待验证。核实 MIT 代码仓库与公开数据集文件索引，未运行或复现。",
+      "whyRelevant": "拓扑地图不需要精确几何，但省略路口可能使视觉观察失去对应关系；位置已知也不能消除过期边带来的绕行。适合分别评估拓扑覆盖、视觉定位/接地、边时效与规划执行，而不只比较成功率。把每步真值定位作为诊断上界，另设实际定位输入与局部可通行性验证；不要把地图简化和地图错误混为一谈。",
+      "publishedAt": "2026-12-28T21:28:45Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.45578v1",
+        "https://arxiv.org/html/2612.45578v1",
+        "https://github.com/muxin-zhou/MapNavBench",
+        "https://huggingface.co/datasets/MuxinZhou/MapNavBench",
+        "https://github.com/muxin-zhou/MapNavBench/blob/c5b7d04a34471be48db0561e38cf661c4acd8285/analysis/clean_round/cr_closures.py"
+      ],
+      "verifiedAt": "2027-01-01T04:16:27Z"
+    },
     {
       "id": "arxiv-2612.42510",
       "category": "paper",
