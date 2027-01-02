@@ -1,13 +1,31 @@
 {
   "schemaVersion": 2,
   "mode": "assistant-reviewed",
-  "updatedAt": "2027-01-01T04:16:27Z",
+  "updatedAt": "2027-01-02T03:48:44Z",
   "review": {
     "status": "reviewed",
     "method": "primary-source-review",
-    "reviewedAt": "2027-01-01T04:16:27Z"
+    "reviewedAt": "2027-01-02T03:48:44Z"
   },
   "items": [
+    {
+      "id": "arxiv-2612.49133",
+      "category": "paper",
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.49133v1",
+      "source": "arXiv · Zhu 等",
+      "summary": "核对原文 §2–5、表 1–3 及 SimpleVLN 原文训练设置。A2G 把重复的导航决策逻辑从在线规划迁至离线策略图编译：协调 agent 根据训练回放的失败统计定位问题，子图 agent 修改技能接口，检查点 agent 对比成功/失败的出口观测并修改退出条件。候选图先静态检查类型、数据流和停止门控，经过配对训练回合与留出选择集质量/耗时筛选才替换旧图；作者称选择集轨迹不提供给 agent。部署固定图结构，根据单目 RGB、局部相对里程计及冻结 SimpleVLN 的技能输出决定继续、探测、恢复或停止，不调用在线规划 agent 或外部 VLM critic，但仍需导航模型推理。离线使用 R2R-CE 约 5% 训练数据在 4B 上编译，直接迁移至 9B；R2R-CE Val-Unseen 上相同 9B 基线 SR/SPL 76.7%/72.6%，完整图 82.1%/73.9%，初始图 69.4%/63.1%，仅故障证据路由 79.6% SR、仅契约协商 70.7%。RxR-CE 图迁移 SR/SPL 84.2%/71.7%，但 SimpleVLN 原文 §3.3、4.1 确认其权重训练包含 RxR，因此是策略图迁移而非整个系统未见 RxR。9.6ms 是排除本地 VLN 推理的编排耗时（基线 9.0ms），每回合 83.2s 对比基线 69.7s，反而增加约 19%；离线迭代共 479 万 token。Unitree G1 通过 RTX 5090 服务器执行，论文两次定性演示，不是汇总实测或板载时延验证。截至核对，仓库仅项目页、README 与素材，完整代码和策略图未发布。作者报告，未复现。",
+      "whyRelevant": "把常见失败恢复、重访检测和停止确认编译成带证据出口的可执行状态图，可以减少重复高层推理，尤其适合技能接口稳定的导航任务。需区别策略控制流图与空间拓扑地图；对开放语义、目标变更和新工具仍可能需要在线推理。评测时固定导航主干，分别报告决策编排、低层推理、整回合耗时和成功率，避免把控制面毫秒数当作整机响应。",
+      "publishedAt": "2026-12-30T18:55:11Z",
+      "summaryType": "研究整理",
+      "evidenceUrls": [
+        "https://arxiv.org/abs/2612.49133v1",
+        "https://arxiv.org/html/2612.49133v1",
+        "https://github.com/Liwei-Zhu/A2G",
+        "https://arxiv.org/html/2610.23203v1"
+      ],
+      "verifiedAt": "2027-01-02T03:48:44Z"
+    },
     {
       "id": "arxiv-2612.45578",
       "category": "paper",
